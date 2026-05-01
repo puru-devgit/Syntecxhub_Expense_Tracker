@@ -1,0 +1,143 @@
+.card {
+  background: var(--clr-surface);
+  border-radius: var(--radius);
+  padding: 24px 28px;
+  box-shadow: var(--shadow);
+}
+
+.heading {
+  font-size: 1rem;
+  font-weight: 600;
+  color: var(--clr-text);
+  margin-bottom: 18px;
+  display: flex;
+  align-items: center;
+  gap: 10px;
+}
+
+.count {
+  background: var(--clr-primary);
+  color: #fff;
+  font-size: 0.72rem;
+  font-weight: 700;
+  padding: 2px 8px;
+  border-radius: 999px;
+}
+
+.empty {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 10px;
+  padding: 36px 0;
+  color: var(--clr-muted);
+  font-size: 0.9rem;
+}
+
+.empty span {
+  font-size: 2.2rem;
+}
+
+.list {
+  list-style: none;
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+}
+
+.item {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  padding: 12px 14px;
+  border-radius: 8px;
+  border: 1.5px solid var(--clr-border);
+  transition: border-color 0.15s, opacity 0.28s ease, transform 0.28s ease,
+              max-height 0.28s ease, padding 0.28s ease;
+  overflow: hidden;
+  max-height: 80px;
+}
+
+.item:hover {
+  border-color: #c7d2fe;
+}
+
+.removing {
+  opacity: 0;
+  transform: translateX(18px);
+  max-height: 0;
+  padding-top: 0;
+  padding-bottom: 0;
+  border-width: 0;
+  pointer-events: none;
+}
+
+.badge {
+  font-size: 0.7rem;
+  font-weight: 600;
+  color: #fff;
+  padding: 3px 9px;
+  border-radius: 999px;
+  white-space: nowrap;
+  flex-shrink: 0;
+}
+
+.info {
+  flex: 1;
+  display: flex;
+  flex-direction: column;
+  gap: 2px;
+  min-width: 0;
+}
+
+.title {
+  font-size: 0.92rem;
+  font-weight: 500;
+  color: var(--clr-text);
+  white-space: nowrap;
+  overflow: hidden;
+  text-overflow: ellipsis;
+}
+
+.date {
+  font-size: 0.75rem;
+  color: var(--clr-muted);
+}
+
+.amount {
+  font-size: 0.95rem;
+  font-weight: 700;
+  color: var(--clr-text);
+  white-space: nowrap;
+  flex-shrink: 0;
+}
+
+.delete {
+  background: none;
+  border: none;
+  color: var(--clr-muted);
+  font-size: 0.8rem;
+  cursor: pointer;
+  padding: 4px 6px;
+  border-radius: 6px;
+  transition: background 0.15s, color 0.15s;
+  flex-shrink: 0;
+  min-width: 24px;
+}
+
+.delete:hover:not(:disabled) {
+  background: #fee2e2;
+  color: var(--clr-danger);
+}
+
+.deleting {
+  color: var(--clr-muted);
+  cursor: default;
+  opacity: 0.5;
+}
+
+@media (max-width: 480px) {
+  .badge {
+    display: none;
+  }
+}
